@@ -1,9 +1,9 @@
---- 
+---
 date: {{date}}
-tags: [#inbox] 
+tags: [inbox]
 ---
 
-# 제목
+# {{title}}
 
 ## 원본 생각
 - 

@@ -1,14 +1,10 @@
-
 ---
-
 date: {{date}}
-status: one of "status/seed, status/in-progress, status/done, status/hold"
-tags: [#reference]
 source: 
-
+tags: [reference]
 ---
 
-# 개념/기술명
+# {{title}}
 
 ## 한 줄 요약
 

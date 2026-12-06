@@ -1,9 +1,6 @@
-
 ---
-
 date: {{date}}
-tags: [#log]
-
+tags: [log]
 ---
 
 # {{date}}

@@ -1,19 +1,17 @@
-
 ---
-
 date: {{date}}
-status: one of "status/seed, status/in-progress, status/done, status/hold"
-tags: [#thinking]
-
+status: draft
+status_changed: {{date}}
+tags: [thinking]
 ---
 
-# 질문 혹은 명제
+# {{title}}
 
 ## 지금 드는 생각
 
+## 근거
 
 ## 반론 혹은 긴장
-
 
 ## 연결되는 것
 - [[]]
